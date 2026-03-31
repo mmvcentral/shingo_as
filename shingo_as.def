@@ -1,0 +1,118 @@
+;LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL
+;L                                                    L
+;L        JJ JJJJJ  JJJJ JJJJJJ JJJJJJ JJJJJJ JJJJJJ  L
+;L       JJ JJ    JJ      JJ   JJ     JJ     JJ       L
+;L      JJ JJJJ  JJ      JJ   JJJJJ  JJJJJ  JJJJJ     L
+;L     JJ JJ    JJ      JJ       JJ     JJ     JJ     L
+;L  JJJ  JJ     JJJJ   JJ   JJJJJ  JJJJJ  JJJJJ       L
+;L                                                    L
+;LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL
+;------------------------------------------------------
+;---------------------| General |----------------------
+;------------------------------------------------------
+;   
+;        Name : SP-Shingo Yabuki
+;          Type : Character
+;       Author : JFCT555
+;              Version : 10,16,2009
+;        System : Special (97-XI)
+;              Website : jfct555.mugenlatinoamerica.com
+;               E-Mail : jfct.555@gmail.com
+;
+;------------------------------------------------------
+; INFORMATION ---------------------------------------
+;------------------------------------------------------
+
+[Info]
+
+name         ="Shingo Yabuki"
+displayname  ="Shingo Yabuki Ramkun"
+versiondate  =06,14,2003
+mugenversion =1.0
+author="Ramkun,JFCT555"
+pal.defaults=1,2,3,4,5,8,9,10,11
+
+;------------------------------------------------------
+; FILES -----------------------------------------------
+;------------------------------------------------------
+
+[Files]
+
+cmd      =codigo/Shingo.cmd
+cns      =codigo/Shingo-C.cns
+st       =codigo/Shingo-C.cns
+stcommon =codigo/Shingo-Common.cns
+sprite   =archivos/Shingo.sff
+anim     =archivos/Shingo.air
+sound    =archivos/Shingo.snd
+pal1=paletas/Shingo02.act
+pal2=paletas/Shingo04.act
+pal3=paletas/Shingo06.act
+pal4=paletas/Shingo01.act
+pal5=paletas/Shingo03.act
+pal6=paletas/Shingo05.act
+pal7=paletas/Shingo08.act
+pal8=paletas/Shingo10.act
+pal9=paletas/Shingo12.act
+pal10=paletas/Shingo07.act
+pal11=paletas/Shingo09.act
+pal12=paletas/Shingo11.act
+st1=codigo/Shingo-N.cns
+st2=codigo/Shingo-S.cns
+st3=codigo/Shingo-H.cns
+st4=EX.cns
+st5=shingo_tag.cns
+;------------------------------------------------------
+; PALETTES --------------------------------------------
+;------------------------------------------------------
+; Default
+;------------------------------------------------------
+
+
+;------------------------------------------------------
+; The King Of Fighters XI
+;------------------------------------------------------
+
+;pal1     = paletas/The_King_Of_Fighters_XI/Shingo02.act
+;pal2     = paletas/The_King_Of_Fighters_XI/Shingo04.act
+;pal3     = paletas/The_King_Of_Fighters_XI/Shingo06.act
+;pal4     = paletas/The_King_Of_Fighters_XI/Shingo01.act
+;pal5     = paletas/The_King_Of_Fighters_XI/Shingo03.act
+;pal6     = paletas/The_King_Of_Fighters_XI/Shingo05.act
+;pal7     = paletas/The_King_Of_Fighters_XI/Shingo08.act
+;pal8     = paletas/The_King_Of_Fighters_XI/Shingo10.act
+;pal9     = paletas/The_King_Of_Fighters_XI/Shingo12.act
+;pal10    = paletas/The_King_Of_Fighters_XI/Shingo07.act
+;pal11    = paletas/The_King_Of_Fighters_XI/Shingo09.act
+;pal12    = paletas/The_King_Of_Fighters_XI/Shingo11.act
+
+;------------------------------------------------------
+; The King Of Fighters 97-03
+;------------------------------------------------------
+
+;pal1     = paletas/The_King_Of_Fighters_97-03/Shingo02.act
+;pal2     = paletas/The_King_Of_Fighters_97-03/Shingo04.act
+;pal3     = paletas/The_King_Of_Fighters_97-03/Shingo06.act
+;pal4     = paletas/The_King_Of_Fighters_97-03/Shingo01.act
+;pal5     = paletas/The_King_Of_Fighters_97-03/Shingo03.act
+;pal6     = paletas/The_King_Of_Fighters_97-03/Shingo05.act
+;pal7     = paletas/The_King_Of_Fighters_97-03/Shingo08.act
+;pal8     = paletas/The_King_Of_Fighters_97-03/Shingo10.act
+;pal9     = paletas/The_King_Of_Fighters_97-03/Shingo12.act
+;pal10    = paletas/The_King_Of_Fighters_97-03/Shingo07.act
+;pal11    = paletas/The_King_Of_Fighters_97-03/Shingo09.act
+;pal12    = paletas/The_King_Of_Fighters_97-03/Shingo11.act
+
+;------------------------------------------------------ 
+;-------| Tijuana B.C., October 16, 2009 |--------------
+;------------------------------------------------------
+;------- http://jfct555.mugenlatinoamerica.com --------
+;------------------------------------------------------
+;-------------------| End of File | -------------------
+;------------------------------------------------------
+;[map]
+;a4b_assist1=1000
+
+[Arcade]
+intro.storyboard=
+ending.storyboard=
